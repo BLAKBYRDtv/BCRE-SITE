@@ -104,6 +104,13 @@ header.solid{background:var(--navy);box-shadow:0 1px 0 #ffffff14}
 .shots.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .shots.three img:not(.big){min-height:150px}
 .shots.three .big{grid-column:1/-1;min-height:320px}
+.build{margin-top:28px}
+.build-h{font-size:13px;font-weight:500;color:var(--gold-l);margin-bottom:12px}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.strip figure{margin:0}
+.strip img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.strip figcaption{font-size:13px;color:#9fb0c4;margin-top:8px}
+@media(max-width:760px){.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px}.strip figure{flex:0 0 72%;scroll-snap-align:start}}
 .proj+.proj{margin-top:clamp(56px,7vw,96px)}
 .proj.flip .shots{order:2}
 .pname{font-size:clamp(32px,3.2vw,44px);margin-bottom:16px}
@@ -292,6 +299,15 @@ footer .mark b{color:#fff;font-size:17px}
         <div><dt>Retail</dt><dd>80,000+ SF</dd></div>
       </dl>
       <p class="credit">Developed by Velocity Companies and ARCTRUST. BCRE is part of the Hampton Park development.</p>
+    </div>
+  </div>
+  <div class="wrap build reveal">
+    <div class="build-h">From the build: Hampton Park</div>
+    <div class="strip">
+      <figure><img src="img/hampton-build-retail.jpg" alt="New retail building at Hampton Park nearing completion" loading="lazy"><figcaption>Retail shell nearing completion</figcaption></figure>
+      <figure><img src="img/hampton-build-garage.jpg" alt="The new parking deck at Hampton Park" loading="lazy"><figcaption>Parking deck</figcaption></figure>
+      <figure><img src="img/hampton-build-window.jpg" alt="View over the Hampton Park site from inside the office building during construction" loading="lazy"><figcaption>Site work from the office floors</figcaption></figure>
+      <figure><img src="img/hampton-build-roof.jpg" alt="View from the Hampton Park office roof during construction" loading="lazy"><figcaption>From the roof, Central Avenue beyond</figcaption></figure>
     </div>
   </div>
   <div class="wrap proj flip">
