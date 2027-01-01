@@ -128,6 +128,23 @@ header.solid{background:var(--navy);box-shadow:0 1px 0 #ffffff14}
 @media(max-width:1020px){.proj,.feat .head{grid-template-columns:minmax(0,1fr)}.proj.flip .shots{order:0}}
 @media(max-width:560px){.shots{grid-template-columns:minmax(0,1fr)}.shots img{min-height:220px}}
 
+
+/* pipeline */
+.pipe{background:var(--mist)}
+.pipe-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--gold);border-top:3px solid var(--gold);margin-top:48px}
+.pcard{background:#fff;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;gap:14px}
+.pcard .ph{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px}
+.pcard .ph img{width:100%;height:220px;object-fit:cover;display:block}
+.pcard h3{font-size:34px}
+.pcard p{color:var(--mute);margin:0}
+.pcard .status{align-self:flex-start;font-size:13px;font-weight:600;padding:6px 14px;background:var(--navy);color:var(--gold-l)}
+.pcard dl{margin:6px 0 0;border-top:1px solid var(--line)}
+.pcard dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.pcard dt{color:var(--gold-d)}.pcard dd{margin:0;text-align:right}
+.pcard .note{font-size:13px;color:var(--mute)}
+.bio-photo{width:180px;height:180px;object-fit:cover;object-position:50% 20%;display:block;margin-bottom:26px;border-bottom:3px solid var(--gold)}
+@media(max-width:860px){.pipe-grid{grid-template-columns:minmax(0,1fr)}}
+
 /* transactions */
 .tx{width:100%;border-collapse:collapse;margin-top:48px;font-size:16px}
 .tx th{text-align:left;font-weight:500;font-size:13px;color:var(--gold-d);padding:0 16px 14px 0;border-bottom:2px solid var(--gold)}
@@ -200,7 +217,7 @@ footer .mark b{color:#fff;font-size:17px}
   <div class="nav">
     <a class="mark" href="#top" aria-label="BCRE Commercial home"><img src="img/logo-white.png" alt="BCRE Commercial" style="height:38px;width:auto;display:block"><span>Development &amp; Investment</span></a>
     <nav aria-label="Main">
-      <a href="#firm">The Firm</a><a href="#platform">Platform</a><a href="#markets">Markets</a><a href="#projects">Projects</a><a href="#transactions">Transactions</a><a href="#leadership">Leadership</a>
+      <a href="#firm">The Firm</a><a href="#platform">Platform</a><a href="#markets">Markets</a><a href="#projects">Projects</a><a href="#pipeline">Pipeline</a><a href="#transactions">Transactions</a><a href="#leadership">Leadership</a>
     </nav>
     <a class="btn" href="#contact">Contact <span class="ar">→</span></a>
   </div>
@@ -306,7 +323,7 @@ footer .mark b{color:#fff;font-size:17px}
         <div><dt>Next door</dt><dd>New 700,000 SF regional hospital</dd></div>
         <div><dt>Status</dt><dd>Phase one open; later phases in planning</dd></div>
       </dl>
-      <p class="credit">Developed by Velocity Companies and ARCTRUST. BCRE is part of the Hampton Park development.</p>
+      <p class="credit">Developed by Velocity Companies and ARCTRUST. Gregory Baker was part of the development team with Republic Real Estate Group.</p>
     </div>
   </div>
   <div class="wrap build reveal">
@@ -388,7 +405,7 @@ footer .mark b{color:#fff;font-size:17px}
     </div>
     <div class="reveal">
       <h3 class="pname">Dollar General, Oxon Hill</h3>
-      <p>A ground-up store on Livingston Road in Oxon Hill, built for Dollar General under a long-term net lease. It was a smaller deal with a simple lesson: find the right site, line up a national tenant, fill the capital gap mid-construction, and deliver.</p>
+      <p>A ground-up store on Livingston Road in Oxon Hill, built for Dollar General under a long-term net lease. It was a smaller deal with a simple lesson: find the right site, line up a national tenant, keep construction moving, and deliver.</p>
       <p>The store opened in 2019 and gives the neighborhood everyday essentials close to home. It’s the kind of single-tenant project BCRE looks for alongside its larger redevelopments.</p>
       <dl class="facts2">
         <div><dt>Location</dt><dd>6712 Livingston Rd, Oxon Hill, MD</dd></div>
@@ -396,7 +413,7 @@ footer .mark b{color:#fff;font-size:17px}
         <div><dt>Tenant</dt><dd>Dollar General, net lease</dd></div>
         <div><dt>Completed</dt><dd>2019</dd></div>
       </dl>
-      <p class="credit">Joint-venture development by ARCTRUST and Velocity. Gregory Baker invested in the project during development.</p>
+      <p class="credit">Joint-venture development by ARCTRUST and Velocity. Gregory Baker was part of the development team.</p>
     </div>
   </div>
   <div class="wrap proj">
@@ -406,16 +423,48 @@ footer .mark b{color:#fff;font-size:17px}
     <div class="reveal">
       <h3 class="pname">Mitchellville Town Center</h3>
       <p>A planned 600,000 SF mixed-use town center on Central Avenue in Bowie, pairing 302 new homes with a grocery store, pharmacy, restaurant, and fuel and convenience, the first new retail serving Largo and Bowie in a decade.</p>
-      <p>The site sits between three of Prince George’s County’s highest-income neighborhoods, Fairwood, Brock Hall and Woodmore, with two signalized entrances on Central Avenue and Six Flags America nearby.</p>
+      <p>The site sits between three of Prince George’s County’s highest-income neighborhoods, Fairwood, Brock Hall and Woodmore, with two signalized entrances on Central Avenue. It fronts the former Six Flags America site, now headed for major redevelopment.</p>
       <dl class="facts2">
         <div><dt>Location</dt><dd>12800 Central Ave, Bowie, MD</dd></div>
         <div><dt>Program</dt><dd>600,000 SF mixed-use</dd></div>
         <div><dt>Residential</dt><dd>302 units</dd></div>
         <div><dt>Retail</dt><dd>Grocer, pharmacy, restaurant, fuel</dd></div>
         <div><dt>Market</dt><dd>$144,948 avg. household income, 1 mile</dd></div>
-        <div><dt>Status</dt><dd>Pipeline</dd></div>
+        <div><dt>Status</dt><dd>Seeking County approval</dd></div>
       </dl>
       <p class="credit">Concept plan by Velocity. Leasing by Republic Real Estate Group and KLNB. Rendering is conceptual.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band pipe" id="pipeline">
+  <div class="wrap">
+    <div class="reveal"><div class="label">Pipeline</div><h2>What’s next.</h2></div>
+    <div class="pipe-grid reveal">
+      <article class="pcard">
+        <div class="ph"><img src="img/capitol-garages.jpg" alt="The existing row of one-story garages on the Capitol Hill site" loading="lazy"><img src="img/capitol-layout.jpg" alt="Tentative site layout for eight townhomes" loading="lazy"></div>
+        <span class="status">Active, moving ahead in 2027</span>
+        <h3>Townhomes at the Capitol</h3>
+        <p>A row of one-story storage garages off 16th Street SE in Capitol Hill, five minutes’ walk from Potomac Avenue Metro, becomes eight new brick alley townhomes. Each home has three bedrooms, a finished lower level, private parking and outdoor space, in a joint venture with the landowner.</p>
+        <dl>
+          <div><dt>Location</dt><dd>Capitol Hill / Hill East, Washington, DC</dd></div>
+          <div><dt>Homes</dt><dd>8 townhomes, about 1,830 to 1,970 SF</dd></div>
+          <div><dt>Total</dt><dd>15,345 SF for sale</dd></div>
+          <div><dt>Structure</dt><dd>Joint venture with the landowner</dd></div>
+        </dl>
+        <p class="note">Investor materials available on request.</p>
+      </article>
+      <article class="pcard">
+        <span class="status">Under review, 2027</span>
+        <h3>Annapolis estate homes</h3>
+        <p>More than 20 wooded acres on the Broadneck peninsula near Sandy Point, zoned for single-family homes. BCRE is evaluating a small community of quality homes with two- and three-car garages on generous lots, built around the existing forest.</p>
+        <dl>
+          <div><dt>Location</dt><dd>Annapolis, Anne Arundel County, MD</dd></div>
+          <div><dt>Site</dt><dd>20+ acres, R1 zoning</dd></div>
+          <div><dt>Concept</dt><dd>Estate lots, about 8 to 18 homes</dd></div>
+          <div><dt>Stage</dt><dd>Due diligence</dd></div>
+        </dl>
+      </article>
     </div>
   </div>
 </section>
@@ -428,7 +477,7 @@ footer .mark b{color:#fff;font-size:17px}
         <thead><tr><th>Asset</th><th>Location</th><th>Strategy</th><th class="num">Scale</th></tr></thead>
         <tbody>
           <tr><td>The Huntington</td><td data-l="Location">Chevy Chase, DC</td><td data-l="Strategy">Multifamily value-add</td><td class="num" data-l="Scale">127 units</td></tr>
-          <tr><td>Townhomes at the Capitol</td><td data-l="Location">Capitol Hill, DC</td><td data-l="Strategy">Townhome development · Equity raise</td><td class="num" data-l="Scale">Townhome community</td></tr>
+          <tr><td>Townhomes at the Capitol</td><td data-l="Location">Capitol Hill, DC</td><td data-l="Strategy">Alley townhome development · Equity raise</td><td class="num" data-l="Scale">8 townhomes</td></tr>
         </tbody>
       </table>
       <p class="fine">Opportunities presented by BCRE to its investor and partner network.</p>
@@ -451,9 +500,10 @@ footer .mark b{color:#fff;font-size:17px}
   <div class="wrap">
     <div class="reveal"><div class="label">Leadership</div><h2>Principal-led.</h2></div>
     <div class="bio reveal">
+      <img class="bio-photo" src="img/gregory-baker.jpg" alt="Gregory Baker" loading="lazy">
       <div class="bio-name">Gregory Baker</div>
       <div class="bio-role">General Manager · Licensed Real Estate Professional</div>
-      <p>Gregory Baker leads BCRE’s development and investment activity. He originates and structures opportunities across owners, lenders and equity partners, and has served as owner’s representative on residential construction, managing contracts, draw schedules and delivery.</p>
+      <p>Gregory Baker leads BCRE’s development and investment activity. He has worked in real estate since 1992, on deals with national brands including Wawa, Dollar General and Lidl, and on major mall redevelopments. He originates and structures opportunities across owners, lenders and equity partners, and has served as owner’s representative on residential construction, managing contracts, draw schedules and delivery.</p>
       <p>A serial entrepreneur, he has built and operated companies in federal IT and government contracting, media distribution and international commodities, a background that brings operating discipline and an extensive relationship network to every BCRE transaction.</p>
     </div>
   </div>
