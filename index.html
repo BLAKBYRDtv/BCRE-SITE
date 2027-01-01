@@ -95,6 +95,28 @@ header.solid{background:var(--navy);box-shadow:0 1px 0 #ffffff14}
 .mkt .status{align-self:flex-start;font-size:13px;font-weight:600;padding:6px 14px;background:var(--gold);color:var(--navy)}
 .mkt .status.home{background:var(--navy);color:var(--gold-l)}
 
+
+/* featured project */
+.feat{background:var(--navy);color:#fff}
+.feat .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:56px}
+.feat .head p{margin:0}
+.proj{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.shots.three{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.shots.three .big{grid-column:1/-1;min-height:320px}
+.proj+.proj{margin-top:clamp(56px,7vw,96px)}
+.proj.flip .shots{order:2}
+.pname{font-size:clamp(32px,3.2vw,44px);margin-bottom:16px}
+.feat .label{color:var(--gold-l)}
+.feat p{color:#c9d2dc}
+.shots{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:10px}
+.shots img{display:block;width:100%;height:100%;object-fit:cover;min-height:260px;border-top:3px solid var(--gold)}
+.facts2{margin:28px 0 0;border-top:2px solid var(--gold)}
+.facts2 div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #ffffff2a;font-size:15.5px}
+.facts2 dt{color:var(--gold)}.facts2 dd{margin:0;text-align:right}
+.credit{font-size:13.5px;color:#9fb0c4;margin-top:18px}
+@media(max-width:1020px){.proj,.feat .head{grid-template-columns:minmax(0,1fr)}.proj.flip .shots{order:0}}
+@media(max-width:560px){.shots{grid-template-columns:minmax(0,1fr)}.shots img{min-height:220px}}
+
 /* transactions */
 .tx{width:100%;border-collapse:collapse;margin-top:48px;font-size:16px}
 .tx th{text-align:left;font-weight:500;font-size:13px;color:var(--gold-d);padding:0 16px 14px 0;border-bottom:2px solid var(--gold)}
@@ -167,7 +189,7 @@ footer .mark b{color:#fff;font-size:17px}
   <div class="nav">
     <a class="mark" href="#top" aria-label="BCRE home"><b>BCRE<i style="display:inline-block;width:7px;height:7px;background:#c09a5b;margin-left:2px;font-style:normal"></i></b><span>Development &amp; Investment</span></a>
     <nav aria-label="Main">
-      <a href="#firm">The Firm</a><a href="#platform">Platform</a><a href="#markets">Markets</a><a href="#transactions">Transactions</a><a href="#leadership">Leadership</a>
+      <a href="#firm">The Firm</a><a href="#platform">Platform</a><a href="#markets">Markets</a><a href="#projects">Projects</a><a href="#transactions">Transactions</a><a href="#leadership">Leadership</a>
     </nav>
     <a class="btn" href="#contact">Contact <span class="ar">→</span></a>
   </div>
@@ -242,6 +264,50 @@ footer .mark b{color:#fff;font-size:17px}
         <p>Our base across the District, Maryland and Northern Virginia, where BCRE has structured multifamily and townhome opportunities for investors and overseen residential construction.</p>
         <ul><li>Value-add multifamily<span>Active</span></li><li>Townhome development<span>Active</span></li><li>Owner’s representation<span>Active</span></li></ul>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="band feat" id="projects">
+  <div class="wrap head reveal">
+    <div><div class="label">Projects</div><h2>Built, not just planned.</h2></div>
+    <p>Two Prince George’s County redevelopments that replaced aging malls with new places to shop, work and get services.</p>
+  </div>
+  <div class="wrap proj">
+    <div class="shots three reveal">
+      <img class="big" src="img/hampton-office.jpg" alt="The six-story glass office building at Hampton Park" loading="lazy" width="1086" height="724">
+      <img src="img/hampton-retail.jpg" alt="New retail buildings at Hampton Park" loading="lazy" width="1086" height="724">
+      <img src="img/hampton-wawa.jpg" alt="The Wawa at Hampton Park at sunset" loading="lazy" width="1086" height="724">
+    </div>
+    <div class="reveal">
+      <h3 class="pname">Hampton Park</h3>
+      <p>The former 25-acre Hampton Mall, remade as a $250 million mixed-use development at Central Avenue and the Capital Beltway, inside a federal Opportunity Zone. Phase one delivered a six-story, 115,000 SF office building for the County’s health and human services agencies, with a 26,000 SF senior center, plus new retail.</p>
+      <dl class="facts2">
+        <div><dt>Location</dt><dd>Capitol Heights, MD</dd></div>
+        <div><dt>Site</dt><dd>About 25 acres</dd></div>
+        <div><dt>Program</dt><dd>500,000+ SF mixed-use</dd></div>
+        <div><dt>Office</dt><dd>115,000 SF, 6 stories</dd></div>
+        <div><dt>Retail</dt><dd>80,000+ SF, including Wawa</dd></div>
+      </dl>
+      <p class="credit">Developed by Velocity Companies and ARCTRUST. BCRE is part of the Hampton Park development.</p>
+    </div>
+  </div>
+  <div class="wrap proj flip">
+    <div class="shots reveal">
+      <img src="img/livingston-giant.jpg" alt="The new Giant grocery store at The Shoppes at Livingston Square on opening day" loading="lazy" width="1086" height="724">
+      <img src="img/livingston-pylon.jpg" alt="The Shoppes at Livingston Square sign on Livingston Road" loading="lazy" width="724" height="1086">
+    </div>
+    <div class="reveal">
+      <h3 class="pname">The Shoppes at Livingston Square</h3>
+      <p>A 1970s mall in Fort Washington torn down and rebuilt as a new grocery-anchored center: a new Giant, restaurant pads for McDonald’s, KFC and Taco Bell, and new retail buildings, serving a community that needed better access to fresh food.</p>
+      <dl class="facts2">
+        <div><dt>Location</dt><dd>Fort Washington, MD</dd></div>
+        <div><dt>Site</dt><dd>About 11 acres</dd></div>
+        <div><dt>Anchor</dt><dd>New 43,000 SF Giant</dd></div>
+        <div><dt>Center size</dt><dd>71,166 SF</dd></div>
+        <div><dt>Completed</dt><dd>2023, 100% leased</dd></div>
+      </dl>
+      <p class="credit">Developed by Velocity Companies and Republic Real Estate Group. Gregory Baker was part of the development team.</p>
     </div>
   </div>
 </section>
