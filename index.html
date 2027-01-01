@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BCRE | Real Estate Development &amp; Investment</title>
+<meta name="description" content="BCRE is a real estate development and investment firm. Affordable, workforce, multifamily, townhome and mixed-use development and capital partnerships in Washington, DC and West Palm Beach.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: institutional, restrained, expensive. A firm that closes, not one that pitches.
+   IDEA: the offering memorandum: hairline rules, generous margins, numbers set like a term sheet.
+   PICTURE: looking up a cobalt glass curtain wall at dusk, drawn in true perspective.
+   COLOUR and TYPE: Cowboys royal blue #003594 and navy #041e42, antique gold #c09a5b with champagne #f2eadc fields, silver hairlines, on white; Cormorant Garamond display, Inter Tight text.
+   LAYOUT: full-bleed navy hero split with the tower; white editorial bands; navy close. */
+:root{color-scheme:light;--ink:#041e42;--blue:#003594;--navy:#041e42;--silver:#869397;--gold:#c09a5b;--gold-d:#8c6a34;--gold-l:#dcc293;--mist:#f2eadc;--line:#e1d6c3;--mute:#5a6675;--white:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--white);color:var(--ink);font:300 17px/1.65 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.04;text-wrap:balance;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(38px,4.6vw,60px)}
+h3{font-size:30px}
+p{margin:0 0 1.1em;max-width:62ch}
+strong{font-weight:500}
+.wrap{max-width:1280px;margin:0 auto}
+.band{padding:clamp(64px,9vw,140px) max(5vw,20px)}
+.label{font-size:13px;font-weight:500;color:var(--gold-d);margin-bottom:22px;display:flex;align-items:center;gap:14px}
+.label::before{content:"";width:36px;height:1px;background:currentColor}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:30;transition:background .3s,box-shadow .3s;color:#fff}
+header.solid{background:var(--navy);box-shadow:0 1px 0 #ffffff14}
+.nav{display:flex;align-items:center;gap:28px;padding:20px max(5vw,20px);max-width:1380px;margin:0 auto}
+.mark{display:flex;align-items:baseline;gap:14px;text-decoration:none;margin-right:auto}
+.mark b{font:600 22px/1 "Inter Tight",sans-serif;letter-spacing:.32em}
+.mark span{font-size:12.5px;color:#c3cad1;border-left:1px solid #ffffff40;padding-left:14px}
+.nav nav{display:flex;gap:30px}
+.nav nav a{text-decoration:none;font-size:14.5px;font-weight:400;color:#dfe4e9;padding:10px 0;border-bottom:1px solid transparent}
+.nav nav a:hover{color:#fff;border-color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 28px;border:1px solid currentColor;background:transparent;color:inherit;font:500 14.5px "Inter Tight",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:#fff;color:var(--navy);border-color:#fff}
+.btn.solid{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:600}
+.btn.solid:hover{background:var(--gold-l);color:var(--navy);border-color:var(--gold-l)}
+.btn .ar{transition:transform .2s}.btn:hover .ar{transform:translateX(4px)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);min-height:min(100vh,920px)}
+.hero .copy{padding:clamp(140px,16vh,190px) max(5vw,20px) clamp(56px,7vw,96px) max(5vw,20px);display:flex;flex-direction:column;justify-content:space-between;gap:56px;max-width:760px;margin-left:auto;width:100%}
+.hero h1{font-size:clamp(50px,6.4vw,92px)}
+.hero h1 em{font-style:italic;color:var(--gold-l)}
+.hero p{font-size:19px;color:#c9d2dc;margin-top:28px;max-width:46ch}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.ticker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--gold)}
+.ticker div{padding:20px 20px 0 0}
+.ticker div+div{padding-left:20px;border-left:1px solid #ffffff2a}
+.ticker dt{font-size:12.5px;color:var(--gold);margin-bottom:6px}
+.ticker dd{margin:0;font-size:15.5px;color:#eef1f4;font-weight:400}
+.tower{position:relative;background:#0a2a63;overflow:hidden}
+.tower svg{position:absolute;inset:0;width:100%;height:100%}
+.tower .cap{position:absolute;left:28px;bottom:24px;font-size:12.5px;color:var(--gold-l);display:flex;gap:10px;align-items:center}
+.tower .cap::before{content:"";width:24px;height:1px;background:currentColor}
+
+/* intro */
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,6vw,110px)}
+.intro .big{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,3vw,40px);line-height:1.22;color:var(--ink);max-width:none;margin:0 0 40px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--gold)}
+.pillars div{padding:26px 26px 0 0}
+.pillars div+div{padding-left:26px;border-left:1px solid var(--line)}
+.pillars h3{font-size:25px;margin-bottom:10px}
+.pillars p{font-size:15.5px;color:var(--mute);margin:0}
+
+/* platform */
+.platform{background:var(--mist)}
+.plat-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:56px}
+.plat-head p{color:var(--mute);margin:0}
+.svc{display:grid;border-color:#d6c7ad;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:32px;padding:30px 0;border-top:1px solid var(--line);align-items:baseline}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc h3{font-size:32px}
+.svc p{margin:0;color:var(--mute);font-size:16px}
+.svc .k{font-size:14px;color:var(--gold-d);font-weight:500;text-align:right}
+
+/* markets */
+.mkts{border-top:3px solid var(--gold)!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--gold);margin-top:56px;border:1px solid var(--line)}
+.mkt{background:#fff;padding:clamp(32px,4vw,56px);display:flex;flex-direction:column;gap:18px;position:relative}
+.mkt .coord{font-size:13px;color:var(--gold-d);font-variant-numeric:tabular-nums}
+.mkt h3{font-size:clamp(36px,3.6vw,50px)}
+.mkt p{color:var(--mute);margin:0}
+.mkt ul{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--line)}
+.mkt li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px;display:flex;justify-content:space-between;gap:16px}
+.mkt li span{color:var(--mute)}
+.mkt .status{align-self:flex-start;font-size:13px;font-weight:600;padding:6px 14px;background:var(--gold);color:var(--navy)}
+.mkt .status.home{background:var(--navy);color:var(--gold-l)}
+
+/* transactions */
+.tx{width:100%;border-collapse:collapse;margin-top:48px;font-size:16px}
+.tx th{text-align:left;font-weight:500;font-size:13px;color:var(--gold-d);padding:0 16px 14px 0;border-bottom:2px solid var(--gold)}
+.tx td{padding:26px 16px 26px 0;border-bottom:1px solid #d6c7ad;vertical-align:baseline}
+.tx td:first-child{font-family:"Cormorant Garamond",serif;font-size:28px;line-height:1.1;color:var(--ink)}
+.tx .num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tx th.num{text-align:right}
+.fine{font-size:13.5px;color:var(--mute);margin-top:20px}
+
+/* partner */
+.partner{background:var(--blue);color:#fff}
+.partner .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:56px;border-top:2px solid var(--gold)}
+.partner .grid div{padding:30px 30px 0 0}
+.partner .grid div+div{padding-left:30px;border-left:1px solid #ffffff2e}
+.partner h3{font-size:30px;margin-bottom:12px}
+.partner p{color:#d6def0;font-size:16px}
+.partner .label,.contact .label{color:var(--gold-l)}
+
+/* leadership */
+.lead .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,6vw,110px)}
+.bio-name{font-family:"Cormorant Garamond",serif;font-size:44px;line-height:1;padding-bottom:16px;border-bottom:2px solid var(--gold);display:inline-block}
+.bio-role{color:var(--gold-d);font-weight:500;font-size:15px;margin:10px 0 28px}
+.bio p{color:#2b3a4f}
+
+/* contact */
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,110px)}
+.contact p{color:#c9d2dc}
+.contact dl{margin:40px 0 0;border-top:2px solid var(--gold)}
+.contact dl div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid #ffffff2a;font-size:15.5px}
+.contact dt{color:var(--gold)}.contact dd{margin:0;text-align:right}
+form{display:grid;gap:22px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+label{display:grid;gap:8px;font-size:13px;color:#b5c0cc;font-weight:400}
+input,select,textarea{font:400 16px "Inter Tight",sans-serif;padding:12px 0;min-height:48px;border:0;border-bottom:1px solid #ffffff4d;background:transparent;color:#fff;width:100%;border-radius:0}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--gold)}
+select option{color:var(--navy)}
+textarea{min-height:110px;resize:vertical}
+.status-msg{font-size:15px;color:#dfe5ec;min-height:1.6em}
+.hp{position:absolute;left:-9999px}
+
+footer{border-top:3px solid var(--gold);background:#020f2b;color:#9aa6b4;font-size:13.5px;padding:44px max(5vw,20px)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .mark b{color:#fff;font-size:17px}
+
+@media (prefers-reduced-motion:no-preference){.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}.reveal.in{opacity:1;transform:none}}
+@media(max-width:1020px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .hero .copy{max-width:none;padding-top:130px}
+  .tower{min-height:440px}
+  .intro .wrap,.lead .wrap,.contact .wrap,.plat-head{grid-template-columns:minmax(0,1fr)}
+  .nav nav{display:none}
+}
+@media(max-width:760px){
+  .pillars,.partner .grid,.mkts{grid-template-columns:minmax(0,1fr)}
+  .pillars div,.pillars div+div,.partner .grid div,.partner .grid div+div{padding:24px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .partner .grid div,.partner .grid div+div{border-bottom-color:#ffffff2e}
+  .svc{grid-template-columns:minmax(0,1fr);gap:8px}.svc .k{text-align:left}
+  .ticker{grid-template-columns:minmax(0,1fr)}.ticker div+div{padding-left:0;border-left:0}
+  .row{grid-template-columns:minmax(0,1fr)}
+  .mark span{display:none}
+  .tx thead{display:none}.tx tr{display:grid;padding:18px 0;border-bottom:1px solid var(--line)}
+  .tx td{border:0;padding:3px 0}.tx .num{text-align:left}
+  .tx td:not(:first-child)::before{content:attr(data-l) "  ";color:var(--silver);font-size:13px;margin-right:8px}
+}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="nav">
+    <a class="mark" href="#top" aria-label="BCRE home"><b>BCRE<i style="display:inline-block;width:7px;height:7px;background:#c09a5b;margin-left:2px;font-style:normal"></i></b><span>Development &amp; Investment</span></a>
+    <nav aria-label="Main">
+      <a href="#firm">The Firm</a><a href="#platform">Platform</a><a href="#markets">Markets</a><a href="#transactions">Transactions</a><a href="#leadership">Leadership</a>
+    </nav>
+    <a class="btn" href="#contact">Contact <span class="ar">→</span></a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="copy">
+    <div>
+      <h1>Building value in the capital <em>and on the coast.</em></h1>
+      <p>BCRE is a real estate development and investment firm. We acquire, develop and reposition residential and mixed-use real estate alongside institutional and private capital.</p>
+      <div class="cta">
+        <a class="btn solid" href="#contact">Partner with BCRE <span class="ar">→</span></a>
+        <a class="btn" href="#transactions">View transactions</a>
+      </div>
+    </div>
+    <dl class="ticker">
+      <div><dt>Strategy</dt><dd>Ground-up &amp; value-add</dd></div>
+      <div><dt>Asset classes</dt><dd>Affordable &amp; workforce · Multifamily · Mixed-use</dd></div>
+      <div><dt>Markets</dt><dd>Washington, DC · West Palm Beach</dd></div>
+    </dl>
+  </div>
+  <div class="tower" aria-hidden="true">
+    <svg id="tw" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice"></svg>
+    <div class="cap">Development · Investment · Capital Partnerships</div>
+  </div>
+</section>
+
+<section class="band intro" id="firm">
+  <div class="wrap">
+    <div class="reveal"><div class="label">The Firm</div><h2>Disciplined capital. Delivered real estate.</h2></div>
+    <div class="reveal">
+      <p class="big">We operate where development expertise and capital relationships meet: sourcing the opportunity, structuring the partnership and carrying the project through delivery.</p>
+      <div class="pillars">
+        <div><h3>Develop</h3><p>Ground-up multifamily, townhome and mixed-use projects from entitlement through stabilization.</p></div>
+        <div><h3>Invest</h3><p>Value-add acquisitions underwritten conservatively, with a clear business plan for every asset.</p></div>
+        <div><h3>Partner</h3><p>Joint ventures that align owners, operators, lenders and equity around a shared outcome.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band platform" id="platform">
+  <div class="wrap">
+    <div class="plat-head reveal">
+      <div><div class="label">Platform</div><h2>One team across the full life of an asset.</h2></div>
+      <p>BCRE’s principals stay involved from first underwriting to final exit. Partners deal with the decision-makers, not a chain of intermediaries.</p>
+    </div>
+    <div class="reveal">
+      <div class="svc"><h3>Acquisitions</h3><p>Off-market and marketed opportunities, sourced through long-standing owner and broker relationships and underwritten in-house.</p><span class="k">Sourcing · Underwriting</span></div>
+      <div class="svc"><h3>Development</h3><p>Site selection, entitlement, design, permitting and construction management for residential and mixed-use projects.</p><span class="k">Entitlement · Delivery</span></div>
+      <div class="svc"><h3>Capital Markets</h3><p>Structuring and placing equity and debt, from co-GP partnerships and gap equity to private investor syndication, alongside tax-credit and public housing finance.</p><span class="k">Equity · Debt · JV</span></div>
+      <div class="svc"><h3>Asset Management</h3><p>Repositioning, renovation oversight and operational execution, with owner’s-representative control of budgets, draws and schedules.</p><span class="k">Value creation</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="markets">
+  <div class="wrap">
+    <div class="reveal"><div class="label">Markets</div><h2>Rooted in Washington. Expanding to Palm Beach.</h2></div>
+    <div class="mkts reveal">
+      <article class="mkt">
+        <span class="status">Active expansion</span>
+        <span class="coord">26.7153° N, 80.0534° W</span>
+        <h3>West Palm Beach</h3>
+        <p>Palm Beach County faces a deep shortage of homes that working families can afford. BCRE partners with developers, congregations and landowners to deliver affordable and workforce rental housing, bringing private capital and hands-on execution alongside the County’s housing programs.</p>
+        <ul><li>Affordable &amp; workforce multifamily<span>Focus</span></li><li>Co-development &amp; gap equity<span>Focus</span></li><li>Church &amp; institutional land<span>Focus</span></li></ul>
+      </article>
+      <article class="mkt">
+        <span class="status home">Home market</span>
+        <span class="coord">38.9072° N, 77.0369° W</span>
+        <h3>Washington, DC</h3>
+        <p>Our base across the District, Maryland and Northern Virginia, where BCRE has structured multifamily and townhome opportunities for investors and overseen residential construction.</p>
+        <ul><li>Value-add multifamily<span>Active</span></li><li>Townhome development<span>Active</span></li><li>Owner’s representation<span>Active</span></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band platform" id="transactions">
+  <div class="wrap">
+    <div class="reveal"><div class="label">Transactions</div><h2>Selected opportunities</h2></div>
+    <div class="reveal">
+      <table class="tx">
+        <thead><tr><th>Asset</th><th>Location</th><th>Strategy</th><th class="num">Scale</th></tr></thead>
+        <tbody>
+          <tr><td>The Huntington</td><td data-l="Location">Chevy Chase, DC</td><td data-l="Strategy">Multifamily value-add</td><td class="num" data-l="Scale">127 units</td></tr>
+          <tr><td>Townhomes at the Capitol</td><td data-l="Location">Capitol Hill, DC</td><td data-l="Strategy">Townhome development · Equity raise</td><td class="num" data-l="Scale">Townhome community</td></tr>
+        </tbody>
+      </table>
+      <p class="fine">Opportunities presented by BCRE to its investor and partner network.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band partner">
+  <div class="wrap">
+    <div class="reveal"><div class="label">Work with BCRE</div><h2>Built for the people across the table.</h2></div>
+    <div class="grid reveal">
+      <div><h3>Property owners</h3><p>Sell, recapitalize or joint-venture your site. We give a straight read on value and move quickly when the numbers work.</p></div>
+      <div><h3>Investors</h3><p>Access vetted development and value-add opportunities, with principal-level reporting from close through exit.</p></div>
+      <div><h3>Brokers &amp; lenders</h3><p>A buyer and borrower that underwrites carefully, communicates clearly and closes what it commits to.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band lead" id="leadership">
+  <div class="wrap">
+    <div class="reveal"><div class="label">Leadership</div><h2>Principal-led.</h2></div>
+    <div class="bio reveal">
+      <div class="bio-name">Gregory Baker</div>
+      <div class="bio-role">General Manager · Licensed Real Estate Professional</div>
+      <p>Gregory Baker leads BCRE’s development and investment activity. He originates and structures opportunities across owners, lenders and equity partners, and has served as owner’s representative on residential construction, managing contracts, draw schedules and delivery.</p>
+      <p>A serial entrepreneur, he has built and operated companies in federal IT and government contracting, media distribution and international commodities, a background that brings operating discipline and an extensive relationship network to every BCRE transaction.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="label">Contact</div>
+      <h2>Bring us the opportunity.</h2>
+      <p style="margin-top:24px">Sites, recapitalizations, co-investment and financing. Every inquiry is reviewed by a principal.</p>
+      <dl>
+        <div><dt>Email</dt><dd><a href="mailto:info@bcredev.com">info@bcredev.com</a></dd></div>
+        <div><dt>Washington, DC</dt><dd>Headquarters</dd></div>
+        <div><dt>West Palm Beach, FL</dt><dd>Expansion market</dd></div>
+      </dl>
+    </div>
+    <form id="f" name="contact" class="reveal">
+      <label class="hp">Leave blank<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="row">
+        <label>Full name<input id="name" name="name" required autocomplete="name"></label>
+        <label>Company<input id="company" name="company" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label>Email<input id="email" name="email" type="email" required autocomplete="email"></label>
+        <label>Phone<input id="phone" name="phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>I am a<select id="role" name="role"><option>Property owner</option><option>Investor</option><option>Broker</option><option>Lender</option><option>Other</option></select></label>
+        <label>Market<select id="market" name="market"><option>West Palm Beach, FL</option><option>Washington, DC metro</option><option>Other</option></select></label>
+      </div>
+      <label>Opportunity details<textarea id="msg" name="message" placeholder="Address, asset type, size, capital need, timing"></textarea></label>
+      <div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap"><button class="btn solid" type="submit">Submit inquiry <span class="ar">→</span></button><span class="status-msg" id="st" role="status"></span></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="mark"><b>BCRE</b></span>
+    <span>Real Estate Development &amp; Investment · Washington, DC · West Palm Beach, FL</span>
+    <span>© <span id="yr"></span> BCRE. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+{
+  /* tower: looking up a glass curtain wall in perspective */
+  const s=document.getElementById('tw'),NS='http://www.w3.org/2000/svg';
+  const W=600,H=800,bl=70,tl=330,cols=11;
+  const lx=y=>bl+(tl-bl)*(1-y/H);
+  let g=`<defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2c58f"/><stop offset=".3" stop-color="#9a9fb0"/><stop offset=".6" stop-color="#2b4f9a"/><stop offset="1" stop-color="#0a2a63"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#021a4a"/><stop offset=".45" stop-color="#003594"/><stop offset=".7" stop-color="#2a5cc0"/><stop offset="1" stop-color="#0b3a8f"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset=".42" stop-color="#dfe8ff" stop-opacity=".38"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset=".62" stop-color="#f0d29a" stop-opacity=".3"/><stop offset=".8" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#041e42"/><stop offset="1" stop-color="#0a2a63"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <clipPath id="face"><polygon points="${bl},${H} ${W},${H} ${W},0 ${tl},0"/></clipPath>
+  </defs>
+  <rect width="${W}" height="${H}" fill="url(#sky)"/>
+  <polygon points="0,${H} ${bl-26},${H} ${tl-40},0 ${tl-90},0" fill="url(#side)" opacity=".85"/>
+  <polygon points="${bl},${H} ${W},${H} ${W},0 ${tl},0" fill="url(#glass)"/>
+  <g clip-path="url(#face)">`;
+  /* cloud reflections */
+  g+=`<g filter="url(#blur)" fill="#e9efff" opacity=".35"><ellipse cx="430" cy="220" rx="150" ry="40"/><ellipse cx="520" cy="420" rx="120" ry="34"/><ellipse cx="330" cy="560" rx="160" ry="44"/></g>`;
+  /* floors with perspective spacing */
+  let y=H,sp=58,floors=[];
+  while(y>0){floors.push([y,sp]);y-=sp;sp*=.955;}
+  for(const [fy,fs] of floors){
+    const x=lx(fy),bh=fs*.24;
+    g+=`<polygon points="${x},${fy} ${W},${fy} ${W},${fy-bh} ${lx(fy-bh)},${fy-bh}" fill="#041e42" opacity=".55"/>`;
+    g+=`<line x1="${x}" y1="${fy}" x2="${W}" y2="${fy}" stroke="#869397" stroke-width="1.1" opacity=".7"/>`;
+  }
+  /* mullions converging upward */
+  for(let i=1;i<cols;i++){
+    const xb=bl+(W-bl)*i/cols,xt=tl+(W-tl)*i/cols;
+    g+=`<line x1="${xb}" y1="${H}" x2="${xt}" y2="0" stroke="#aeb8c4" stroke-width="${i%2?1:1.8}" opacity=".55"/>`;
+  }
+  g+=`<rect width="${W}" height="${H}" fill="url(#sheen)"/></g>
+  <line x1="${bl}" y1="${H}" x2="${tl}" y2="0" stroke="#c09a5b" stroke-width="3" opacity="1"/>`;
+  s.innerHTML=g;
+
+  const hdr=document.getElementById('hdr');
+  const onScroll=()=>hdr.classList.toggle('solid',scrollY>40);
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const f=document.getElementById('f'),st=document.getElementById('st');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    if(!f.reportValidity())return;
+    const v=id=>(document.getElementById(id)||{}).value||'';
+    const body=['Name: '+v('name'),'Company: '+v('company'),'Email: '+v('email'),'Phone: '+v('phone'),'Role: '+v('role'),'Market: '+v('market'),'','Opportunity details:',v('msg')].join('\n');
+    const subj='BCRE inquiry: '+v('role')+' / '+v('market');
+    location.href='mailto:info@bcredev.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+    st.textContent='Your email app should open with your message ready to send. If it doesn’t, write to info@bcredev.com.';
+  });}
+</script>
+</body>
+</html>
